@@ -1,10 +1,9 @@
 package sofware.ulpgc.katas;
-
 import java.util.*;
 
 public class TareaService {
     private final Map<Integer, Tarea> tareas =  new LinkedHashMap<>();
-    private int nextId = 1;
+    private int siguienteId = 1;
 
     public List<Tarea> listar(){
         return new ArrayList<>(tareas.values());
@@ -21,7 +20,7 @@ public class TareaService {
 
     public Tarea crear(String titulo, boolean hecha) {
         validar(titulo);
-        Tarea t = new Tarea(nextId++, titulo, hecha);
+        Tarea t = new Tarea(siguienteId++, titulo, hecha);
         tareas.put(t.id(), t);
         return t;
     }
@@ -38,6 +37,8 @@ public class TareaService {
     public TareaService(){
         crear("Etudiar IS2", false);
     }
+
+
 
 
 }
