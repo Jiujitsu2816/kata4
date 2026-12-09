@@ -11,7 +11,6 @@ public class main {
 
     public static void main(String[] args) {
         Javalin app = Javalin.create().start(7070);
-
         app.get("/tareas", ctx -> json(ctx, 200, service.listar()));
 
         app.get("/tareas/{id}", ctx -> service.buscar(id(ctx))
