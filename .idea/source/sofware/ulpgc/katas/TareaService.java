@@ -1,4 +1,9 @@
 package sofware.ulpgc.katas;
 
-public class TareaService (){
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+
+public class TareaService {
+    private HashMap<Boolean, Tarea> = new LinkedHashMap<>;
+    private int nextId = 1;
 }
