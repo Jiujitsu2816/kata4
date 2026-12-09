@@ -1,4 +1,3 @@
 package sofware.ulpgc.katas;
 
-public class Tarea {
-}
+public record Tarea(int id, String titulo, boolean hecha) {}
