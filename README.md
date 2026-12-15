@@ -116,8 +116,8 @@ src/main/java/software/ulpgc/kata4/
 | Repetición | Rama / etiqueta | Variación |
 |---|---|---|
 | 1 | `master` (try 1) | — |
-| 2 | `rep2` | <!-- TODO: rehacer; el código estaba dentro de .idea/ y no compilaba --> |
-| 3 | `rep3` | <!-- TODO: idéntica a la 1; introduce una variación pequeña --> |
+| 2 | `rep2` |  |
+| 3 | `rep3` | |
 
 ## Vídeo
 
