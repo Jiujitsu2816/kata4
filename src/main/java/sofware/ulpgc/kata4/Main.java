@@ -1,11 +1,11 @@
-package sofware.ulpgc.katas;
+package sofware.ulpgc.kata4;
 
 import com.google.gson.*;
 import io.javalin.Javalin;
 import io.javalin.http.Context;
 import java.util.Map;
 
-public class main {
+public class Main {
     static final Gson gson = new Gson();
     static final TareaService service = new TareaService();
 

@@ -1,4 +1,4 @@
-package sofware.ulpgc.katas;
+package sofware.ulpgc.kata4;
 import java.util.*;
 
 public class TareaService {
