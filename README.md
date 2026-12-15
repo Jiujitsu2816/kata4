@@ -1,6 +1,5 @@
 # Kata 4 – Servicio web con Javalin
 
-
 **Rama final evaluable:** `master`
 
 ## Objetivo
@@ -98,26 +97,27 @@ src/main/java/software/ulpgc/kata4/
 └── InMemoryTareaRepository.java      Adaptador en memoria (ConcurrentHashMap + AtomicInteger)
 ```
 
-<!-- TODO: ajusta la estructura a lo que tengas realmente tras las correcciones. -->
-
 `TareaService` y `Tarea` no importan nada de Javalin ni de Gson.
 
 ## Verificación
 
-- `TareaServiceTest` (`mvn test`), sin servidor: crear una tarea válida, rechazar un título vacío
-  y devolver `Optional.empty()` al reemplazar una tarea inexistente.
+- `TareaServiceTest` (`mvn test`), sin servidor: crear una tarea, listarla, rechazar un 
+ título vacío, reemplazar una tarea existente y no reemplazar una inexistente.
 - Comprobaciones manuales con curl: las de la sección anterior, incluida una creación seguida de un
   `GET /tareas` que muestra el cambio.
 
-<!-- TODO: pega la salida de mvn test. -->
+```text
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+```
 
 ## Repeticiones
 
 | Repetición | Rama / etiqueta | Variación |
 |---|---|---|
 | 1 | `master` (try 1) | — |
-| 2 | `try2` | <!-- TODO: rehacer; el código estaba dentro de .idea/ y no compilaba --> |
-| 3 | `try3` | <!-- TODO: idéntica a la 1; introduce una variación pequeña --> |
+| 2 | `rep2` | <!-- TODO: rehacer; el código estaba dentro de .idea/ y no compilaba --> |
+| 3 | `rep3` | <!-- TODO: idéntica a la 1; introduce una variación pequeña --> |
 
 ## Vídeo
 
@@ -125,4 +125,5 @@ src/main/java/software/ulpgc/kata4/
 
 ## Uso de IA
 
-<!-- TODO: describe con honestidad cómo usaste la IA. -->
+He usado la IA para el desarrollo de la kata y su pulido: para corregir los distintos errores
+que fueron surgiendo y como revisor para detectar mis fallos durante el desarrollo.
