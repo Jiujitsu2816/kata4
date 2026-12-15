@@ -1,6 +1,8 @@
 package software.ulpgc.kata4;
 
 import org.junit.jupiter.api.Test;
+import sofware.ulpgc.kata4.Tarea;
+import sofware.ulpgc.kata4.TareaService;
 
 import static org.junit.jupiter.api.Assertions.*;
 

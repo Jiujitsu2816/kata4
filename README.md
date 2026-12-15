@@ -1,7 +1,5 @@
-[README.md](https://github.com/user-attachments/files/36345791/README.md)
 # Kata 4 – Servicio web con Javalin
 
-<!-- Antes de subir este README: sustituye todo lo marcado con TODO y borra estos comentarios. -->
 
 **Rama final evaluable:** `master`
 
@@ -68,7 +66,7 @@ curl -i localhost:7070/tareas/abc
 `400` → `{"error":"El id debe ser un número"}`
 
 ```bash
-curl -i -X POST localhost:7070/tareas -d '{"titulo":""}'
+curl -i -X POST localhost:7070/tareas -d '{"titulo":"","hecha":false}'
 ```
 `400` → `{"error":"El titulo es obligatorio"}`
 
@@ -76,6 +74,16 @@ curl -i -X POST localhost:7070/tareas -d '{"titulo":""}'
 curl -i -X POST localhost:7070/tareas -d '{bad'
 ```
 `400` → `{"error":"JSON inválido"}`
+
+```bash
+curl -i -X POST localhost:7070/tareas -d '{"titulo":"x","hecha":"quizas"}'
+```
+`400` → `{"error":"'hecha' debe ser true o false"}`
+
+```bash
+curl -i -X POST localhost:7070/tareas -d ''
+```
+`400` → `{"error":"Cuerpo vacío"}`
 
 ## Estructura y clases principales
 
